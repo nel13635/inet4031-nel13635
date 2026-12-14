@@ -1,0 +1,2 @@
+# Evidence handling
+Run collector on your own VM. Review all output before committing to the public repository. Never publish secrets, raw Terraform state, kubeconfig, or credentials. Copy the initial image.json to evidence/image-before.json and final image.json to evidence/image-after.json after review. Keep timestamped runs; latest is a convenience symlink. Replace matrix paths with the actual dated directory before submission. All initial Fail statuses mean unverified, not observed failures.

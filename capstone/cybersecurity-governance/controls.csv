@@ -1,0 +1,20 @@
+id	area	control	test	expected	status	evidence
+C-01	Image	No fixable CRITICAL vulnerabilities	Review FixedVersion for CRITICAL	Control satisfied	Fail	evidence/latest/image.json
+C-02	Image	No CRITICAL vulnerabilities	Count CRITICAL findings	Control satisfied	Fail	evidence/latest/image.json
+C-03	Image	HIGH/CRITICAL findings triaged	Compare baseline and final reports	Control satisfied	Fail	evidence/latest/image.json
+C-04	Repo	No unresolved historical secrets	Review every fingerprint against triage	Control satisfied	Fail	evidence/latest/gitleaks.json
+C-05	Repo	No unresolved working tree secrets	Review findings	Control satisfied	Fail	evidence/latest/gitleaks-dir.json
+C-06	Workload	Web runs as UID 10001 and non-root	Inspect web security context	Control satisfied	Fail	evidence/latest/workloads.txt
+C-07	Workload	Web disallows privilege escalation	Inspect allowPrivilegeEscalation	Control satisfied	Fail	evidence/latest/workloads.txt
+C-08	Workload	Web drops ALL capabilities	Inspect capabilities	Control satisfied	Fail	evidence/latest/workloads.txt
+C-09	Workload	Web and DB have CPU and memory limits	Inspect resources	Control satisfied	Fail	evidence/latest/workloads.txt
+C-10	RBAC	Web identity cannot read secrets	Expected no for get/list secrets	Control satisfied	Fail	evidence/latest/rbac.txt
+C-11	RBAC	Web identity cannot modify deployments	Expected no for create/patch deployments	Control satisfied	Fail	evidence/latest/rbac.txt
+C-12	RBAC	Prometheus cannot read secrets	Expected no for get/list secrets	Control satisfied	Fail	evidence/latest/rbac.txt
+C-13	Network	Default namespace unauthorized pod cannot reach DB	Expected timeout	Control satisfied	Fail	evidence/latest/network.txt
+C-14	Network	Other namespace unauthorized pod cannot reach DB	Expected timeout	Control satisfied	Fail	evidence/latest/network.txt
+C-15	Network	DB policy selects intended clients only	Inspect selectors and port 5432	Control satisfied	Fail	evidence/latest/policy.txt
+C-16	Process	Master protected by active ruleset	Inspect enforcement and bypasses	Control satisfied	Fail	evidence/latest/rulesets.json
+C-17	Process	Deploy gate requires three jobs	Inspect required status checks	Control satisfied	Fail	evidence/latest/rulesets.json
+C-18	Process	Infrastructure configuration passes static checks	Review failed checks	Control satisfied	Fail	evidence/latest/checkov.json
+C-19	Process	Evidence collection completes under five minutes	Elapsed seconds < 300	Control satisfied	Fail	evidence/latest/runtime.txt
