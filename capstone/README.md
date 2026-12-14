@@ -1,0 +1,2 @@
+## How to run this — Cybersecurity Governance
+Follow the existing Local VM setup and Week 7–9 rebuild instructions first. See [RUNBOOK](capstone/cybersecurity-governance/RUNBOOK.md) for scanner installation, health checks, evidence collection and remediation. Run `bash capstone/cybersecurity-governance/collect-evidence.sh` from the repository root. Review evidence before committing to this public repository.

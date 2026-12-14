@@ -1,0 +1,14 @@
+namespace/audit-test-51807 created
+namespace=default expected=blocked (timeout) destination=db:5432
+pod/audit-probe-51807 created
+pod/audit-probe-51807 condition met
+command terminated with exit code 1
+actual exit=1 (inspect output; refusal or exec error is not proof of policy denial)
+pod "audit-probe-51807" deleted from default namespace
+namespace=audit-test-51807 expected=blocked (timeout) destination=db:5432
+pod/audit-probe-51807 created
+pod/audit-probe-51807 condition met
+command terminated with exit code 1
+actual exit=1 (inspect output; refusal or exec error is not proof of policy denial)
+pod "audit-probe-51807" deleted from audit-test-51807 namespace
+Verify DB readiness and authorized web connectivity separately before marking blocked tests Pass.

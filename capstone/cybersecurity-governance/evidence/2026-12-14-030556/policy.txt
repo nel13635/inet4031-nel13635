@@ -1,0 +1,31 @@
+apiVersion: v1
+items:
+- apiVersion: networking.k8s.io/v1
+  kind: NetworkPolicy
+  metadata:
+    creationTimestamp: "2026-12-13T20:35:27Z"
+    generation: 1
+    name: db-clients
+    namespace: default
+    resourceVersion: "20633"
+    uid: d0196948-42a9-450b-8065-b8018993e7ab
+  spec:
+    ingress:
+    - from:
+      - podSelector:
+          matchLabels:
+            app: web
+      - podSelector:
+          matchLabels:
+            app: db-exporter
+      ports:
+      - port: 5432
+        protocol: TCP
+    podSelector:
+      matchLabels:
+        app: db
+    policyTypes:
+    - Ingress
+kind: List
+metadata:
+  resourceVersion: ""

@@ -1,0 +1,16 @@
+nodes.txt	0
+pods.txt	0
+policy.txt	0
+accounts.txt	0
+health.txt	7
+prometheus.txt	1
+rulesets-list.json	0
+rulesets.json	0
+workloads.txt	1
+image.json	0
+manifests.json	0
+checkov.json	1
+kube-score	1
+gitleaks.json	1
+gitleaks-dir.json	1
+network	0

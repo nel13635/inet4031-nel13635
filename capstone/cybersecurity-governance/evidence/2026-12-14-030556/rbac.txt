@@ -1,0 +1,8 @@
+system:serviceaccount:default:default | get secrets | expected=no | actual=no | exit=1
+system:serviceaccount:default:default | list secrets | expected=no | actual=no | exit=1
+system:serviceaccount:default:default | create deployments | expected=no | actual=no | exit=1
+system:serviceaccount:default:default | patch deployments | expected=no | actual=no | exit=1
+system:serviceaccount:monitoring:prometheus-server | get secrets | expected=no | actual=no | exit=1
+system:serviceaccount:monitoring:prometheus-server | list secrets | expected=no | actual=no | exit=1
+system:serviceaccount:monitoring:prometheus-server | create deployments | expected=no | actual=no | exit=1
+system:serviceaccount:monitoring:prometheus-server | patch deployments | expected=no | actual=no | exit=1

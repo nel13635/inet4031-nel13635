@@ -2,7 +2,7 @@
 
 Draft to complete after execution: This sprint focuses on turning security configurations into repeatable evidence rather than relying on screenshots. The Local VM baseline makes database isolation and the default ServiceAccount important areas to evaluate.
 
-- What worked: [actual result]
-- What was difficult: [actual obstacle and resolution]
-- What I would improve: [specific next step]
-- Rebuild lesson: [observed gap]
+- What worked: The automated evidence collection script successfully collected security scan reports, Kubernetes configuration information, and RBAC test results. All eight RBAC checks matched their expected outcomes, demonstrating that the tested ServiceAccounts had restricted permissions.
+- What was difficult: Rebuilding the environment and installing the required security tools were the most challenging parts of the project. I encountered Docker permission issues, missing dependencies, and incorrect download URLs. I addressed these issues by correcting user permissions, installing missing tools, and troubleshooting individual commands. I though I had all of it under control before the rebuild section, but I still ran into some issues.
+- What I would improve: I would prioritize resolving the vulnerabilities and potential exposed secrets identified during the security scans. I would also improve application availability, verify NetworkPolicy enforcement, and strengthen the evidence collection script's error handling to make troubleshooting easier.
+- Rebuild lesson: Rebuilding the environment revealed that my existing documentation did not include every dependency or configuration step required for a fresh VM. I learned the importance of documenting software installation, user permissions, environment variables, and service configuration. More comprehensive documentation would make future rebuilds faster, more reliable, and less dependent on prior knowledge.

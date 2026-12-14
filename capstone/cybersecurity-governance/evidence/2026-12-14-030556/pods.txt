@@ -1,0 +1,10 @@
+NAMESPACE     NAME                                      READY   STATUS             RESTARTS          AGE
+default       db-data-v2-7f4dd8dbc-59dq5                0/1     Running            0                 43m
+default       web-7d466b76f6-8gvzb                      0/1     CrashLoopBackOff   116 (2m14s ago)   63d
+kube-system   coredns-7cfb7bc9c7-gjspm                  1/1     Running            12 (3h2m ago)     70d
+kube-system   helm-install-traefik-crd-4h6tf            0/1     Completed          0                 70d
+kube-system   helm-install-traefik-rzktn                0/1     Completed          2 (70d ago)       70d
+kube-system   local-path-provisioner-77b9867795-hfzrg   1/1     Running            12 (3h2m ago)     70d
+kube-system   metrics-server-6dc596dfb8-4nndx           1/1     Running            12 (3h2m ago)     70d
+kube-system   svclb-traefik-2936412d-gl47h              2/2     Running            24 (3h2m ago)     70d
+kube-system   traefik-7c8544f77-b9hkt                   1/1     Running            12 (3h2m ago)     70d

@@ -1,0 +1,2 @@
+NAME               STATUS   ROLES           AGE   VERSION
+nelson-inet-4031   Ready    control-plane   70d   v1.36.5+k3s1

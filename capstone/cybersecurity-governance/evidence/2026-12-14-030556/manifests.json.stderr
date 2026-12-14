@@ -1,0 +1,6 @@
+2026-12-14T03:06:19Z	INFO	[misconfig] Misconfiguration scanning is enabled
+2026-12-14T03:06:19Z	INFO	[checks-client] Need to update the checks bundle
+2026-12-14T03:06:19Z	INFO	[checks-client] Downloading the checks bundle...
+234.57 KiB / 234.57 KiB [-----------------------------------------------------------------------------] 100.00% ? p/s 100ms2026-12-14T03:06:21Z	INFO	[terraform scanner] Scanning root module	file_path="."
+2026-12-14T03:06:21Z	WARN	[terraform parser] Variable values were not found in the environment or variable files. Evaluating may not work correctly.	module="root" variables="flask_secret_key, postgres_db, postgres_password, postgres_user"
+2026-12-14T03:06:21Z	INFO	Detected config files	num=1
